@@ -64,7 +64,7 @@
 
 ## 5. Используемые технологии
 
-- Python
+- Python (рекомендуемая версия - ДОБАВИТЬ !!!!!)
 - pandas
 - requests
 - beautifulsoup4
